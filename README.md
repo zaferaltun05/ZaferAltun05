@@ -2,40 +2,55 @@
 
 # Zafer Sezer Altun
 
-**Windows tools · Network diagnostics · Server systems**
+**IT Support · Network Troubleshooting · System Administration · Software Development · Windows & Linux · Automation · C# / .NET**
 
-[LinkedIn](https://www.linkedin.com/in/zafer-sezer-altun-28934417b/) · [Email](mailto:zafer.s.altun@gmail.com) · [Public projects](https://github.com/zaferaltun05?tab=repositories&type=public)
+[LinkedIn](https://www.linkedin.com/in/zafer-sezer-altun-28934417b/) · [Email](mailto:zafer.s.altun@gmail.com) · [Public Repositories](https://github.com/zaferaltun05?tab=repositories&type=public)
 
-![C#](https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=dotnet&logoColor=white) ![.NET](https://img.shields.io/badge/.NET-512BD4?style=flat-square&logo=dotnet&logoColor=white) ![Python](https://img.shields.io/badge/Python-245679?style=flat-square&logo=python&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-2463A6?style=flat-square&logo=typescript&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-0867A4?style=flat-square&logo=docker&logoColor=white) ![Lua](https://img.shields.io/badge/Lua-222267?style=flat-square&logo=lua&logoColor=white)
+![C#](https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=dotnet&logoColor=white) ![.NET](https://img.shields.io/badge/.NET-512BD4?style=flat-square&logo=dotnet&logoColor=white) ![Windows](https://img.shields.io/badge/Windows-0078D6?style=flat-square&logo=windows&logoColor=white) ![Linux](https://img.shields.io/badge/Linux-333333?style=flat-square&logo=linux&logoColor=white) ![Python](https://img.shields.io/badge/Python-245679?style=flat-square&logo=python&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-2463A6?style=flat-square&logo=typescript&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-0867A4?style=flat-square&logo=docker&logoColor=white) ![Lua](https://img.shields.io/badge/Lua-222267?style=flat-square&logo=lua&logoColor=white)
 
 </div>
 
-I'm Zafer, a developer based in Istanbul. I build tools that help people troubleshoot Windows PCs and networks. I'm open to **IT support and junior systems roles in Istanbul**.
+I'm Zafer, a Computer Engineering graduate based in Istanbul focused on **IT support, network troubleshooting, Windows/Linux system administration, automation, and C# / .NET software development**. I'm open to **IT support and junior systems roles in Istanbul**.
 
-## Projects
+## Featured Projects
 
-### Networking & IT support
+| Project | Focus | Release | Highlights |
+| --- | --- | --- | --- |
+| [**Internet Evidence**](https://github.com/zaferaltun05/internet-evidence) | Network Monitoring & ISP Evidence | [`v1.0.0`](https://github.com/zaferaltun05/internet-evidence/releases/tag/v1.0.0) | Continuous local internet outage detector with SQLite WAL storage and offline HTML/CSV/JSON dispute reports (162 automated tests). |
+| [**PrintReady**](https://github.com/zaferaltun05/print-ready) | Prepress & DTF Image QA | [`v1.3.0`](https://github.com/zaferaltun05/print-ready/releases/tag/v1.3.0) | Inspects DPI, transparency, detached pixel islands, and semi-transparent halo residue with Quick/Detailed scan modes and batch check. |
+| [**NetCheck**](https://github.com/zaferaltun05/netcheck) | Network Diagnostics CLI & Web UI | [`v1.2.0`](https://github.com/zaferaltun05/netcheck/releases/tag/v1.2.0) | Zero-dependency Windows CLI and local web dashboard for DNS, ICMP, TCP, HTTP, and hop latency with single-target vs. outage isolation. |
+| [**FilePilot**](https://github.com/zaferaltun05/file-pilot) | Safe File Automation | [`v1.3.1`](https://github.com/zaferaltun05/file-pilot/releases/tag/v1.3.1) | Rule-based local file organizer with mandatory preview, persistent pre-move journal, startup crash recovery, and verified batch undo. |
+| [**ServerDeck**](https://github.com/zaferaltun05/server-deck) | Self-Hosted Server Monitor | [`v1.2.0`](https://github.com/zaferaltun05/server-deck/releases/tag/v1.2.0) | Lightweight ASP.NET Core monitor with secure first-run admin setup, real-time CPU/RAM history charts, Windows/Linux collectors, and Docker/systemd files. |
+| [**HelpdeskKit**](https://github.com/zaferaltun05/helpdesk-kit) | IT Support Toolkit | [`v1.2.0`](https://github.com/zaferaltun05/helpdesk-kit/releases/tag/v1.2.0) | Windows support toolkit with privacy-redacted ZIP bundle preview (IPv4/IPv6/secrets) and explicit administrator confirmation gates. |
 
-| Project | What it does |
-| --- | --- |
-| **Internet Evidence** | Tracks connection drops over time and exports PDF and CSV reports with latency, packet loss and DNS measurements. |
-| **NetCheck** | Runs a one-time connection check from the command line or a local web interface to help pinpoint DNS, ping and HTTPS issues. |
-| **HelpdeskKit** | Prepares a support ticket and lets you mask device and network details before sharing a diagnostic bundle. |
-| **ServerDeck** | Charts CPU and memory usage and displays disk space and running processes in a self-hosted dashboard. |
-| **LogLens** | Filters log files by severity or pattern, follows new entries and exports matching lines. |
+## All 10 Open-Source Tools
 
-### Windows & creative tools
+### Networking, Servers & IT Support
 
-| Project | What it does |
-| --- | --- |
-| **PrintReady** | Checks print resolution at the intended size and highlights stray pixels that can show up on dark fabric. |
-| **WinDoctor** | Checks Windows services, drivers and event logs, then lets you review repair actions before running them. |
-| **DiskLens** | Maps folder sizes and finds duplicate files to help you decide where to free up space. |
-| **BatteryScope** | Compares a laptop battery’s current full-charge capacity with its original design capacity and tracks changes over time. |
-| **FilePilot** | Previews batch renames and folder changes before moving files, then records each operation for undo. |
+| Project | Version | Description |
+| --- | --- | --- |
+| [**internet-evidence**](https://github.com/zaferaltun05/internet-evidence) | [`v1.0.0`](https://github.com/zaferaltun05/internet-evidence/releases/tag/v1.0.0) | Tracks connection drops over time and exports offline HTML, CSV, and JSON evidence reports with latency, packet loss, and DNS measurements. |
+| [**netcheck**](https://github.com/zaferaltun05/netcheck) | [`v1.2.0`](https://github.com/zaferaltun05/netcheck/releases/tag/v1.2.0) | Multi-target DNS, ICMP, TCP, and HTTP diagnostics from the command line or a local web UI. |
+| [**helpdesk-kit**](https://github.com/zaferaltun05/helpdesk-kit) | [`v1.2.0`](https://github.com/zaferaltun05/helpdesk-kit/releases/tag/v1.2.0) | Diagnostic support bundle builder with IPv4/IPv6/token redaction preview and explicit elevation gates. |
+| [**server-deck**](https://github.com/zaferaltun05/server-deck) | [`v1.2.0`](https://github.com/zaferaltun05/server-deck/releases/tag/v1.2.0) | Self-hosted dashboard charting live CPU and memory history with secure first-run setup and Docker/systemd support. |
+| [**log-lens**](https://github.com/zaferaltun05/log-lens) | [`v1.3.0`](https://github.com/zaferaltun05/log-lens/releases/tag/v1.3.0) | Streaming large-file log viewer with cursor-based filtered pagination, Live Tail, and unlimited streaming export. |
+
+### Windows Utilities, Storage & Prepress
+
+| Project | Version | Description |
+| --- | --- | --- |
+| [**print-ready**](https://github.com/zaferaltun05/print-ready) | [`v1.3.0`](https://github.com/zaferaltun05/print-ready/releases/tag/v1.3.0) | Checks print/DTF resolution, transparency, detached pixel islands, and halo residue with background color previews. |
+| [**win-doctor**](https://github.com/zaferaltun05/win-doctor) | [`v1.3.0`](https://github.com/zaferaltun05/win-doctor/releases/tag/v1.3.0) | Read-only Windows 10/11 system health analyzer that distinguishes unknown/permission-denied probes from healthy results. |
+| [**disk-lens**](https://github.com/zaferaltun05/disk-lens) | [`v1.3.0`](https://github.com/zaferaltun05/disk-lens/releases/tag/v1.3.0) | Local disk usage analyzer with live scan progress, cancellation, access-denied reporting, treemap view, and Recycle Bin delete. |
+| [**battery-scope**](https://github.com/zaferaltun05/battery-scope) | [`v1.2.0`](https://github.com/zaferaltun05/battery-scope/releases/tag/v1.2.0) | Laptop battery health and capacity history analyzer with desktop/no-battery handling and measured vs. estimated separation. |
+| [**file-pilot**](https://github.com/zaferaltun05/file-pilot) | [`v1.3.1`](https://github.com/zaferaltun05/file-pilot/releases/tag/v1.3.1) | Rule-based file organizer with preview-before-move, persistent crash-recovery journal, and verified batch undo. |
+
+## Development Approach
+
+These repositories were designed, implemented, tested, and audited using an **AI-assisted engineering workflow** (human product direction, architecture review, and verification combined with AI coding assistants). Every published project includes automated unit/regression tests, GitHub Actions CI, English and Turkish documentation, and explicit notes documenting environment-specific limitations (such as tests not executed on physical multi-OEM hardware or live Linux hosts).
 
 ## Background
 
-I studied Computer Engineering at International Balkan University in Skopje and served as president of IBU Esports. I also work with Unity, React, Next.js, Node.js and PostgreSQL.
-
-**Networking coursework** · Cisco Networking Academy — Introduction to Cisco Packet Tracer
+- **Education:** Computer Engineering, International Balkan University (Skopje) — former president of IBU Esports.
+- **Coursework:** Cisco Networking Academy — Introduction to Cisco Packet Tracer.
+- **Additional Stack:** Unity, React, Next.js, Node.js, PostgreSQL.
