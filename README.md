@@ -2,7 +2,7 @@
 
 🎓 4th-year Computer Engineering student at [International Balkan University (IBU)](https://ibu.edu.mk/) in Skopje, North Macedonia  
 💻 Full-Stack, Game & Server Systems Developer — building web platforms, automation tools, Unity games, and FiveM systems  
-🎯 Chair @ IBU Esports  
+🎯 Former President @ IBU Esports  
 
 ---
 
@@ -26,6 +26,7 @@
 ## 📫 Reach Me
 
 - 📧 [zafer.s.altun@gmail.com](mailto:zafer.s.altun@gmail.com)
+- 🔗 [LinkedIn](https://www.linkedin.com/in/zafer-sezer-altun/)
 - 𝕏 [@zaferaltunnn](https://x.com/zaferaltunnn)
 - 🎮 Discord: `zafer_`
 
