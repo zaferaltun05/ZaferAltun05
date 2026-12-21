@@ -12,21 +12,27 @@
 
 I'm Zafer, a developer based in Istanbul. I build tools that help people troubleshoot Windows PCs and networks. I'm open to **IT support and junior systems roles in Istanbul**.
 
-## What I'm building
+## Projects
 
-**Internet Evidence** started with a question I wanted to answer after a connection dropped. Was the router still reachable, did DNS fail, or was a single website down? The app records measurements over time and exports a report for support teams.
+### Networking & IT support
 
-| Project | What it helps you do |
+| Project | What it does |
 | --- | --- |
-| **NetCheck** | Check DNS, ping and HTTPS together when a site won't load. |
-| **HelpdeskKit** | Prepare a support ticket with a system summary and masked device details. |
-| **PrintReady** | Spot stray pixels in transparent artwork and check resolution at the intended print size. |
+| **Internet Evidence** | Tracks connection drops over time and exports PDF and CSV reports with latency, packet loss and DNS measurements. |
+| **NetCheck** | Runs a one-time connection check from the command line or a local web interface to help pinpoint DNS, ping and HTTPS issues. |
+| **HelpdeskKit** | Prepares a support ticket and lets you mask device and network details before sharing a diagnostic bundle. |
+| **ServerDeck** | Charts CPU and memory usage and displays disk space and running processes in a self-hosted dashboard. |
+| **LogLens** | Filters log files by severity or pattern, follows new entries and exports matching lines. |
 
-## Public projects
+### Windows & creative tools
 
-- [FiveM Admin Menu](https://github.com/zaferaltun05/AdminMenuV1) · In-game moderation tools built with Lua and NUI.
-- [FiveM Admin Site](https://github.com/zaferaltun05/AdminSiteV1) · A web dashboard for server administrators.
-- [Mechanics Calculator](https://github.com/zaferaltun05/mekanik-hesaplama) · Engineering calculations in the browser using HTML, CSS and JavaScript.
+| Project | What it does |
+| --- | --- |
+| **PrintReady** | Checks print resolution at the intended size and highlights stray pixels that can show up on dark fabric. |
+| **WinDoctor** | Checks Windows services, drivers and event logs, then lets you review repair actions before running them. |
+| **DiskLens** | Maps folder sizes and finds duplicate files to help you decide where to free up space. |
+| **BatteryScope** | Compares a laptop battery’s current full-charge capacity with its original design capacity and tracks changes over time. |
+| **FilePilot** | Previews batch renames and folder changes before moving files, then records each operation for undo. |
 
 ## Background
 
