@@ -4,7 +4,7 @@
 
 **IT Support · Network Troubleshooting · System Administration · Software Development · Windows & Linux · Automation · C# / .NET**
 
-[LinkedIn](https://www.linkedin.com/in/zafer-sezer-altun-28934417b/) · [Email](mailto:zafer.s.altun@gmail.com) · [Public Repositories](https://github.com/zaferaltun05?tab=repositories&type=public)
+[Portfolio](https://zaferaltun05.github.io) · [LinkedIn](https://www.linkedin.com/in/zafer-sezer-altun-28934417b/) · [Email](mailto:zafer.s.altun@gmail.com) · [Public Repositories](https://github.com/zaferaltun05?tab=repositories&type=public)
 
 ![C#](https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=dotnet&logoColor=white) ![.NET](https://img.shields.io/badge/.NET-512BD4?style=flat-square&logo=dotnet&logoColor=white) ![Windows](https://img.shields.io/badge/Windows-0078D6?style=flat-square&logo=windows&logoColor=white) ![Linux](https://img.shields.io/badge/Linux-333333?style=flat-square&logo=linux&logoColor=white) ![Python](https://img.shields.io/badge/Python-245679?style=flat-square&logo=python&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-2463A6?style=flat-square&logo=typescript&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-0867A4?style=flat-square&logo=docker&logoColor=white) ![Lua](https://img.shields.io/badge/Lua-222267?style=flat-square&logo=lua&logoColor=white)
 
