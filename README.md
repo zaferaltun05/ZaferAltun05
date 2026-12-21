@@ -1,25 +1,34 @@
-# Hi there, I'm Zafer! 👋
+# Hi there, I'm Zafer 👋
 
-🎓 I'm a 4rd year Computer Engineering student at [International Balkan University (IBU)](https://ibu.edu.mk/)  
+🎓 4th-year Computer Engineering student at [International Balkan University (IBU)](https://ibu.edu.mk/) in Skopje, North Macedonia  
+💻 Full-Stack, Game & Server Systems Developer — building web platforms, automation tools, Unity games, and FiveM systems  
+🎯 Chair @ IBU Esports  
 
-🎮 Passionate about Game Development, AI and Tech ,Fivem Development
-
-🎯 President @ IBU Esports
-
-🎯 President @ President of the Faculty of Engineering
+---
 
 ## 🛠️ Tech Stack
-- 🧠 **Languages:** C, HTML, CSS, C# ,LUA
-- 🎮 **Game Dev:** Unity, C# (3D Mechanics, Combat Systems)
-- 🧪 **Others:** Git & GitHub, VSCode
 
-## 📫 How to reach me:
-- 📧 zafer.s.altun@gmail.com  
-- 🔗 [LinkedIn](https://www.linkedin.com/)
+- **Languages:** TypeScript, JavaScript, Python, C#, Lua, PHP, C, HTML/CSS
+- **Web & Backend:** Next.js, React, Node.js, .NET, Tailwind CSS, Prisma, PostgreSQL, Shopify
+- **Game Dev & Servers:** Unity (3D mechanics & systems), FiveM (Lua & NUI)
+- **Tools & AI:** Git & GitHub, Docker, Vercel, Gemini API, Meta API
+
+---
+
+## 🚀 What I Work On
+
+- Full-stack web applications, dashboards, and e-commerce storefronts
+- Automation platforms & AI-assisted developer tools
+- Multiplayer server systems (FiveM / Lua / NUI) & Unity 3D games
+
+---
+
+## 📫 Reach Me
+
+- 📧 [zafer.s.altun@gmail.com](mailto:zafer.s.altun@gmail.com)
+- 𝕏 [@zaferaltunnn](https://x.com/zaferaltunnn)
 - 🎮 Discord: `zafer_`
 
 ---
 
-> 🧠 "Learning by doing" is my motto.  
-> 👊 Let’s build cool things!
-
+> *"Learning by doing."*
