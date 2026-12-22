@@ -10,7 +10,7 @@
 
 </div>
 
-I'm Zafer, a Computer Engineering graduate based in Istanbul focused on **IT support, network troubleshooting, Windows/Linux system administration, automation, and C# / .NET software development**. I'm open to **IT support and junior systems roles in Istanbul**.
+I'm Zafer, based in Istanbul and focused on **IT support, network troubleshooting, Windows/Linux system administration, automation, and C# / .NET software development**. I'm open to **IT support and junior systems roles in Istanbul**.
 
 ## Projects
 
@@ -38,6 +38,6 @@ These projects were designed, implemented, tested, and audited using an **AI-ass
 
 ## Background
 
-- **Education:** Computer Engineering, International Balkan University (Skopje) — former president of IBU Esports.
+- **Education:** Computer Engineering, International Balkan University (Skopje), studies currently on hold — former president of IBU Esports.
 - **Coursework:** Cisco Networking Academy — Introduction to Cisco Packet Tracer.
 - **Additional Stack:** Unity, React, Next.js, Node.js, PostgreSQL.
