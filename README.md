@@ -14,6 +14,8 @@ I'm Zafer, a Computer Engineering graduate based in Istanbul focused on **IT sup
 
 ## Projects
 
+[![Mihenk, the list of checks](https://raw.githubusercontent.com/zaferaltun05/mihenk/main/docs/screenshots/checks-dark.png)](https://github.com/zaferaltun05/mihenk)
+
 | Project | Focus | Release | Highlights |
 | --- | --- | --- | --- |
 | [**Mihenk**](https://github.com/zaferaltun05/mihenk) | Windows, network and disk checks in one program | [`v0.4.1`](https://github.com/zaferaltun05/mihenk/releases/tag/v0.4.1) | PC health checks, internet outage history with a PDF report, devices on the network, ports, firewall rules, disk map, file organizer with undo, covering personal data in documents, support bundle with personal details masked (250 automated tests). Still in development; [reports are welcome](https://github.com/zaferaltun05/mihenk/issues/new). |
@@ -21,6 +23,14 @@ I'm Zafer, a Computer Engineering graduate based in Istanbul focused on **IT sup
 | [**ServerDeck**](https://github.com/zaferaltun05/server-deck) | Self-Hosted Server Monitor | [`v1.2.1`](https://github.com/zaferaltun05/server-deck/releases/tag/v1.2.1) | Lightweight ASP.NET Core monitor with secure first-run admin setup, real-time CPU/RAM history charts, Windows/Linux collectors, and Docker/systemd files. |
 
 Mihenk brings together nine tools I first built as separate programs.
+
+## Troubleshooting notes
+
+Real problems from a Windows PC, from the first symptom to the tested fix:
+
+- [A site that is reachable and unreachable at the same time](https://zaferaltun05.github.io/projects/troubleshooting.html#unreliable-connection): one failed attempt is not an outage.
+- [A firewall rule that blocked nothing](https://zaferaltun05.github.io/projects/troubleshooting.html#firewall-rule): the rule was on, the firewall itself was off.
+- [An error message nobody could read](https://zaferaltun05.github.io/projects/troubleshooting.html#dns-cache): the answer was in the garbled text all along.
 
 ## Development Approach
 
