@@ -35,6 +35,7 @@ I'm Zafer, a Computer Engineering graduate based in Istanbul focused on **IT sup
 | [**server-deck**](https://github.com/zaferaltun05/server-deck) | [`v1.2.1`](https://github.com/zaferaltun05/server-deck/releases/tag/v1.2.1) | Self-hosted dashboard charting live CPU and memory history with secure first-run setup and Docker/systemd support. |
 | [**log-lens**](https://github.com/zaferaltun05/log-lens) | [`v1.3.1`](https://github.com/zaferaltun05/log-lens/releases/tag/v1.3.1) | Streaming large-file log viewer with cursor-based filtered pagination, Live Tail, and unlimited streaming export. |
 | [**port-finder**](https://github.com/zaferaltun05/port-finder) | [`v1.0.0`](https://github.com/zaferaltun05/port-finder/releases/tag/v1.0.0) | See which program holds a port on Windows, recognise port ranges reserved by Windows, and free a port safely. |
+| [**lan-radar**](https://github.com/zaferaltun05/lan-radar) | [`v1.0.0`](https://github.com/zaferaltun05/lan-radar/releases/tag/v1.0.0) | See every device on your network with name, maker and type, and notice new ones. |
 
 ### Windows Utilities, Storage & Prepress
 
@@ -45,7 +46,6 @@ I'm Zafer, a Computer Engineering graduate based in Istanbul focused on **IT sup
 | [**disk-lens**](https://github.com/zaferaltun05/disk-lens) | [`v1.3.1`](https://github.com/zaferaltun05/disk-lens/releases/tag/v1.3.1) | Local disk usage analyzer with live scan progress, cancellation, access-denied reporting, treemap view, and Recycle Bin delete. |
 | [**battery-scope**](https://github.com/zaferaltun05/battery-scope) | [`v1.2.2`](https://github.com/zaferaltun05/battery-scope/releases/tag/v1.2.2) | Laptop battery health and capacity history analyzer with desktop/no-battery handling and measured vs. estimated separation. |
 | [**file-pilot**](https://github.com/zaferaltun05/file-pilot) | [`v1.3.2`](https://github.com/zaferaltun05/file-pilot/releases/tag/v1.3.2) | Rule-based file organizer with preview-before-move, persistent crash-recovery journal, and verified batch undo. |
-| [**photo-clean**](https://github.com/zaferaltun05/photo-clean) | [`v1.0.0`](https://github.com/zaferaltun05/photo-clean/releases/tag/v1.0.0) | See what your photos reveal (location, device, date) and make lossless clean copies for sharing. |
 | [**backup-check**](https://github.com/zaferaltun05/backup-check) | [`v1.0.0`](https://github.com/zaferaltun05/backup-check/releases/tag/v1.0.0) | Find out whether your backup really holds everything: missing, older and damaged files, without changing anything. |
 
 ## Development Approach
