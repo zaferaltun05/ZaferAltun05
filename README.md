@@ -16,11 +16,11 @@ I'm Zafer, a Computer Engineering graduate based in Istanbul focused on **IT sup
 
 | Project | Focus | Release | Highlights |
 | --- | --- | --- | --- |
-| [**Mihenk**](https://github.com/zaferaltun05/mihenk) | Windows, network and disk checks in one program | [`v0.3.0`](https://github.com/zaferaltun05/mihenk/releases/tag/v0.3.0) | PC health checks, internet outage history with a PDF report, devices on the network, ports, disk map, file organizer with undo, backup check, support bundle with personal details masked (246 automated tests). |
+| [**Mihenk**](https://github.com/zaferaltun05/mihenk) | Windows, network and disk checks in one program | [`v0.4.1`](https://github.com/zaferaltun05/mihenk/releases/tag/v0.4.1) | PC health checks, internet outage history with a PDF report, devices on the network, ports, firewall rules, disk map, file organizer with undo, covering personal data in documents, support bundle with personal details masked (250 automated tests). Still in development; [reports are welcome](https://github.com/zaferaltun05/mihenk/issues/new). |
 | [**PrintReady**](https://github.com/zaferaltun05/print-ready) | Prepress & DTF Image QA | [`v1.3.1`](https://github.com/zaferaltun05/print-ready/releases/tag/v1.3.1) | Inspects DPI, transparency, detached pixel islands, and semi-transparent halo residue with Quick/Detailed scan modes and batch check. |
 | [**ServerDeck**](https://github.com/zaferaltun05/server-deck) | Self-Hosted Server Monitor | [`v1.2.1`](https://github.com/zaferaltun05/server-deck/releases/tag/v1.2.1) | Lightweight ASP.NET Core monitor with secure first-run admin setup, real-time CPU/RAM history charts, Windows/Linux collectors, and Docker/systemd files. |
 
-Mihenk brings together eleven tools I first built as separate programs.
+Mihenk brings together nine tools I first built as separate programs.
 
 ## Development Approach
 
