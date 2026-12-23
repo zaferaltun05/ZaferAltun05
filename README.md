@@ -12,7 +12,49 @@
 
 I'm Zafer. I build practical software for diagnosing problems, making systems easier to manage, and automating repetitive work. My focus is **IT support, Windows/Linux administration, network troubleshooting, automation, and C# / .NET development**.
 
-## 🖥️ Featured work
+## 🚀 New: 18 local-first tools
+
+Open source (MIT), in English and Turkish, without accounts or telemetry. Every project has a release with checksums and says what was not tested.
+
+| Project | What it does | Built with | Automated tests |
+| --- | --- | --- | --- |
+| **[AgentDeck](https://github.com/zaferaltun05/agent-deck)**<br>[Details](https://zaferaltun05.github.io/projects/agent-deck.html) · [Download](https://github.com/zaferaltun05/agent-deck/releases/latest) | Control tower for command-line AI agents: live terminals, task queue, file ownership, mutual review | TypeScript, React | 57 + 11 end-to-end |
+| **[FlowDesk](https://github.com/zaferaltun05/flow-desk)**<br>[Details](https://zaferaltun05.github.io/projects/flow-desk.html) · [Download](https://github.com/zaferaltun05/flow-desk/releases/latest) | Visual workflow automation for Windows with dry runs, approval and a step debugger | C# / .NET 10 | 82 + 10 UI |
+| **[DropLink](https://github.com/zaferaltun05/drop-link)**<br>[Details](https://zaferaltun05.github.io/projects/drop-link.html) · [Download](https://github.com/zaferaltun05/drop-link/releases/latest) | Encrypted file transfer between phones and Windows PCs on the local network; not yet tested with a real phone | Rust, Tauri 2 | 40 + 17 UI |
+| **[StreamPanel](https://github.com/zaferaltun05/stream-panel)**<br>[Details](https://zaferaltun05.github.io/projects/stream-panel.html) · [Download](https://github.com/zaferaltun05/stream-panel/releases/latest) | Control deck for OBS with macros and phone pairing; tested against a simulated OBS | TypeScript, React | 39 + 9 UI |
+| **[LabForge](https://github.com/zaferaltun05/lab-forge)**<br>[Details](https://zaferaltun05.github.io/projects/lab-forge.html) · [Download](https://github.com/zaferaltun05/lab-forge/releases/latest) | Offline network troubleshooting lab: 28 faults to find, packet tracer, subnetting drills | TypeScript | 87 |
+| **[SellerPilot](https://github.com/zaferaltun05/seller-pilot)**<br>[Details](https://zaferaltun05.github.io/projects/seller-pilot.html) · [Download](https://github.com/zaferaltun05/seller-pilot/releases/latest) | Profit per order for small online shops, with dated costs, fees, tax and exchange rates | Python, SQLite | 87 + 12 UI |
+
+<details>
+<summary><b>The other 12 projects</b></summary>
+
+**Systems and IT**
+
+- [DeskOps](https://github.com/zaferaltun05/desk-ops): launch profiles, shortcuts, file rules with undo and window layouts
+- [DeployPilot](https://github.com/zaferaltun05/deploy-pilot): Docker Compose deployments over SSH with health checks and rollback
+
+**AI and documents**
+
+- [DocMind](https://github.com/zaferaltun05/doc-mind): local document search with exact page citations
+- [ModelBench](https://github.com/zaferaltun05/model-bench): speed, memory and blind comparisons of local language models
+
+**Files and games**
+
+- [BackupGuard](https://github.com/zaferaltun05/backup-guard): encrypted backups that are test-restored after every run
+- [GameSave](https://github.com/zaferaltun05/game-save): automatic game-save backups with differences and safe restores
+- [ModVault](https://github.com/zaferaltun05/mod-vault): mod manager that shows conflicts and restores the original files
+
+**Media and creators**
+
+- [StoryForge](https://github.com/zaferaltun05/story-forge): offline writing studio for novels with EPUB export
+- [MockupForge](https://github.com/zaferaltun05/mockup-forge): product mockups with perspective and fabric folds
+- [VoiceForge](https://github.com/zaferaltun05/voice-forge): offline audio cleaning and voice-over scripts
+- [SubtitleForge](https://github.com/zaferaltun05/subtitle-forge): subtitle editor with waveform and quality checks
+- [CreatorDesk](https://github.com/zaferaltun05/creator-desk): video planning, teleprompter, shot lists and sponsors
+
+</details>
+
+## 🖥️ Earlier work
 
 ### [Mihenk](https://github.com/zaferaltun05/mihenk) · Windows troubleshooting toolkit
 
@@ -47,7 +89,7 @@ Nine tools brought together in one program: PC health checks, network devices, p
 
 | Systems & infrastructure | Development & automation |
 | --- | --- |
-| ![Windows](https://img.shields.io/badge/Windows-0078D6?style=flat-square&logo=windows&logoColor=white) ![Linux](https://img.shields.io/badge/Linux-333333?style=flat-square&logo=linux&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-0867A4?style=flat-square&logo=docker&logoColor=white) | ![C#](https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=dotnet&logoColor=white) ![.NET](https://img.shields.io/badge/.NET-512BD4?style=flat-square&logo=dotnet&logoColor=white) ![Python](https://img.shields.io/badge/Python-245679?style=flat-square&logo=python&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-2463A6?style=flat-square&logo=typescript&logoColor=white) ![Lua](https://img.shields.io/badge/Lua-222267?style=flat-square&logo=lua&logoColor=white) |
+| ![Windows](https://img.shields.io/badge/Windows-0078D6?style=flat-square&logo=windows&logoColor=white) ![Linux](https://img.shields.io/badge/Linux-333333?style=flat-square&logo=linux&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-0867A4?style=flat-square&logo=docker&logoColor=white) | ![C#](https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=dotnet&logoColor=white) ![.NET](https://img.shields.io/badge/.NET-512BD4?style=flat-square&logo=dotnet&logoColor=white) ![Python](https://img.shields.io/badge/Python-245679?style=flat-square&logo=python&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-2463A6?style=flat-square&logo=typescript&logoColor=white) ![Rust](https://img.shields.io/badge/Rust-8A3B12?style=flat-square&logo=rust&logoColor=white) ![Lua](https://img.shields.io/badge/Lua-222267?style=flat-square&logo=lua&logoColor=white) |
 | Network troubleshooting · System administration · Self-hosting | Unity · React · Next.js · Node.js · PostgreSQL |
 
 ## 🔍 Troubleshooting notes
@@ -60,7 +102,7 @@ Real Windows PC problems, from first symptom to tested fix:
 
 ## ✅ Development approach
 
-These projects were designed, implemented, tested, and audited using an **AI-assisted engineering workflow**: human product direction, architecture review and verification combined with AI coding assistants. Every published project includes automated unit/regression tests, GitHub Actions CI, English and Turkish documentation, and explicit notes on environment-specific limitations, such as tests not executed on physical multi-OEM hardware or live Linux hosts.
+These projects were designed, implemented, tested, and audited using an **AI-assisted engineering workflow**: human product direction, architecture review and verification combined with AI coding agents (Claude Code and Antigravity for the 18 new projects). Every published project includes automated unit/regression tests, GitHub Actions CI, English and Turkish documentation, and explicit notes on environment-specific limitations, such as tests not executed on physical multi-OEM hardware or live Linux hosts.
 
 ## 🎓 Background
 
